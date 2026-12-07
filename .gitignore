@@ -1,0 +1,4 @@
+﻿.env
+temp_voice.mp3
+__pycache__/
+*.wav
